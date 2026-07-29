@@ -1,6 +1,6 @@
 {
   "name": "@n00bcyb0t/jsploit",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Exploit Development Framework - Session management, HTML parsing, SSL bypass",
   "type": "module",
   "main": "lib/index.js",
